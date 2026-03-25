@@ -1,11 +1,9 @@
-
 package universitystaffapp;
 
 import javax.swing.JFrame;
 
 public class RunUniversityStaffApp {
 
-    
     public static void main(String[] args) {
         UniStaffApp myApp = new UniStaffApp();
 
@@ -17,7 +15,7 @@ public class RunUniversityStaffApp {
 
         // Frame is invisible by default, method to make it visible.
         myApp.setVisible(true);
-        
+
     }// end of main
-    
+
 }// end of class
